@@ -66,16 +66,14 @@ public class WalletApplication {
                             LocalDate.now()));
 
             // Streams API
-
             statementService.filterTransactions(
                     5000);
-
             statementService.monthlyExpenditure(
                     Month.MAY);
-
         } catch (Exception e) {
-
             System.out.println(e.getMessage());
         }
+        statementService.filterTransactions(50000.00);
+
     }
 }
